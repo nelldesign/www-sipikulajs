@@ -37,7 +37,7 @@ html{scroll-behavior:smooth}
 section{padding-top:64px!important;padding-bottom:64px!important}
 section > div{padding-top:0!important;padding-bottom:0!important}
 #top{padding:0!important}
-#top > div{padding:56px 24px!important}
+#top > .hero-text{padding:0 24px 56px!important}
 }
 
 /* Mobil */
@@ -55,7 +55,10 @@ body{padding-bottom:88px}
 .site-head.open .menu{display:flex!important;flex-direction:column;position:absolute;left:12px;right:12px;top:72px;padding:8px;gap:0!important;border-radius:18px;background:rgba(255,255,255,.98);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 16px 40px rgba(0,104,111,.18);z-index:10}
 .site-head.open .menu a{padding:14px 16px;font-size:18px;border-radius:12px}
 .hero-title{font-size:34px!important}
-#top > div{padding:40px 20px 48px!important;gap:28px!important}
+#top > .hero-wrap{padding:12px 12px 0!important}
+#top > .hero-text{padding:0 0 40px!important}
+.hero-card{margin-top:16px!important;padding:24px 20px!important;border-radius:22px!important}
+.hero-img{border-radius:18px!important}
 .hero-art{display:none!important}
 .cta .btn{flex:1 1 100%;justify-content:center;min-height:56px!important;font-size:17px!important}
 section{padding-top:52px!important;padding-bottom:52px!important;padding-left:20px!important;padding-right:20px!important}
@@ -69,3 +72,5 @@ form{padding:20px!important}
 .mobile-bar .ic{width:22px;height:22px}
 }
 @media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
+
+@media (min-width:761px) and (max-width:1024px){.hero-card{margin-top:-60px!important;padding:32px!important}}
